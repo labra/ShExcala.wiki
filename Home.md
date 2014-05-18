@@ -8,7 +8,53 @@ ShExcala can be used as a command line tool to validate RDF graphs against schem
 shexcala --schema schema.shex --rdf file.ttl --iri iri
 ```
 
+## Example
 
+A simple schema file `schema.shex` can be:
 
+```
+prefix :     <http://example.org/>
+prefix foaf: <http://xmlns.com/foaf/0.1/>
+prefix xsd:  <http://www.w3.org/2001/XMLSchema#>
 
+:IssueShape {                    # An <IssueShape> has:
+ :state (:unassigned :assigned), # state which is
+                                 #   unassigned or assigned.
+ :reportedBy @:UserShape         # reported by a :UserShape.
+}
 
+:UserShape {                         # A :UserShape has:
+    (                                # either
+       foaf:name xsd:string          #   a FOAF name
+     |                               #  or
+       foaf:givenName xsd:string+,   #   one or more givenNames
+       foaf:familyName xsd:string)   #   and one familyName.
+}
+```
+
+And a RDF graph file `instance.ttl` can be:
+
+```
+prefix : <http://example.org/>
+prefix foaf: <http://xmlns.com/foaf/0.1/>
+
+:issue1 :state :assigned ;
+    :reportedBy :john .
+	
+:john foaf:givenName "John" ;
+      foaf:familyName "Smith" .
+```
+
+After executing:
+
+```
+shexcala --schema schema.shex --iri http://example.org/issue1 --rdf instance.ttl
+```
+
+The system outputs:
+
+```
+Success:
+<http://example.org/john> -> (<http://example.org/UserShape> )
+<http://example.org/issue1> -> (<http://example.org/IssueShape> )
+```
