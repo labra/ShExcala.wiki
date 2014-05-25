@@ -1,11 +1,20 @@
 # ShExcala documentation wiki
 
-## How to use
+## Validate an Endpoint
+
+ShExcala can be used to validate an IRI in a SPARQL endpoint. 
+
+```
+shexcala --schema schema.shex --endpoint endpointIRI --iri iri
+```
+
+
+## Validate a Turtle file
 
 ShExcala can be used as a command line tool to validate RDF graphs against schema files (using ShEx language). Example:
 
 ```
-shexcala --schema schema.shex --rdf file.ttl --iri iri
+shexcala --schema schema.shex --turtle file.ttl --iri iri
 ```
 
 ## Example
