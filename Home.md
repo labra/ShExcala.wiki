@@ -1,4 +1,6 @@
-# ShExcala documentation wiki
+# ShExcala documentation
+
+Simple usage: 
 
 ## Validate an Endpoint
 
