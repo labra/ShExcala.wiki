@@ -1,15 +1,12 @@
 # ShExcala documentation
 
-Simple usage: 
+## Usage
 
-## Validate an Endpoint
+ShExcala can be used in the following ways:
 
-ShExcala can be used to validate an IRI in a SPARQL endpoint. 
+* As a standalone command line tool. The binaries include a .zip or .tgz file. Once decompressed, it contains an executable file at folder bin which can be used to execute the tool.
 
-```
-shexcala --schema schema.shex --endpoint endpointIRI --iri iri
-```
-
+* As a Jar library. Given that it has been implemented as a Scala library, it can be invoked from any JVM lanuage like Scala or Java. The Jars are published in [BinTray](https://bintray.com/weso/weso-releases/shExcala/view)
 
 ## Validate a Turtle file
 
@@ -69,3 +66,13 @@ Success:
 <http://example.org/john> -> (<http://example.org/UserShape> )
 <http://example.org/issue1> -> (<http://example.org/IssueShape> )
 ```
+
+## Validate an Endpoint
+
+ShExcala can be used to validate an IRI in a SPARQL endpoint. 
+
+```
+shexcala --schema schema.shex --endpoint endpointIRI --iri iri
+```
+
+
