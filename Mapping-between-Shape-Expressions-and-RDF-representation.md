@@ -10,14 +10,14 @@ This page contains a mapping between Shape Expression syntax and RDF representat
 <td>Conjunction
 </td>
 <td>
-<pre>
+```turtle
     :X { :a (1)
        , :b (2)
        }
-</pre>
+```
 </td>
 <td>
-<pre>
+```Turtle
     :X a sh:Shape ;
        sh:property [ sh:predicate :a ;
                      sh:allowedValues 1
@@ -25,6 +25,6 @@ This page contains a mapping between Shape Expression syntax and RDF representat
        sh:property [ sh:predicate :b ;
                      sh:allowedValues 2
                    ] . 
-</pre>
+```
 </td>
 </tr>
