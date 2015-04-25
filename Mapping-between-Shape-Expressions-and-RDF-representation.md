@@ -1,4 +1,4 @@
-This page containsa mapping between Shape Expression syntax and RDF representation based
+This page contains a mapping between Shape Expression syntax and RDF representation based
 
 <table>
 <tr>
@@ -10,11 +10,14 @@ This page containsa mapping between Shape Expression syntax and RDF representati
 <td>Conjunction
 </td>
 <td>
+<pre>
     :X { :a (1)
        , :b (2)
        }
+</pre>
 </td>
 <td>
+<pre>
     :X a sh:Shape ;
        sh:property [ sh:predicate :a ;
                      sh:allowedValues 1
@@ -22,5 +25,6 @@ This page containsa mapping between Shape Expression syntax and RDF representati
        sh:property [ sh:predicate :b ;
                      sh:allowedValues 2
                    ] . 
+</pre>
 </td>
 </tr>
