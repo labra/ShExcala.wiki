@@ -13,7 +13,7 @@ ShExcala can be used in the following ways:
 ShExcala can be used as a command line tool to validate RDF graphs against schema files (using ShEx language). Example:
 
 ```
-shexcala --schema schema.shex --turtle file.ttl --iri iri
+shexcala --schema schema.shex --data file.ttl --node iri
 ```
 
 ## Example
@@ -56,7 +56,7 @@ prefix foaf: <http://xmlns.com/foaf/0.1/>
 After executing:
 
 ```
-shexcala --schema schema.shex --iri http://example.org/issue1 --rdf instance.ttl
+shexcala --schema schema.shex --node http://example.org/issue1 --data instance.ttl
 ```
 
 The system outputs:
@@ -72,7 +72,7 @@ Success:
 ShExcala can be used to validate an IRI in a SPARQL endpoint. 
 
 ```
-shexcala --schema schema.shex --endpoint endpointIRI --iri iri
+shexcala --schema schema.shex --endpoint endpointIRI --node iri
 ```
 
 
