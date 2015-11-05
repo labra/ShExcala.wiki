@@ -1,7 +1,19 @@
-Examples comparing ShEx compact syntax with SHACL
-=================================================
+# Examples comparing ShEx compact syntax with SHACL
 
-Example: items that must have two codes, one with two digits and the other that starts with an uppercase letter.
+## Contents
+* [[Groupings and cardinalities|#ExampleGroupingsCardinalities]]
+* [[Repeated properties|#RepeatedPropertyCodes]]
+
+
+## <a name="ExampleGroupingsCardinalities">Example</a>: Groupings and cardinalities
+
+    <Parent> {
+      ( :hasSon :., :sonBirthDate xsd:date ) +
+    }
+
+Is it possible to represent it in SHACL? See [Issue-57](http://www.w3.org/2014/data-shapes/track/issues/57)
+
+## <a name="RepeatedPropertyCodes">Repeated properties: two codes</a> items that must have two codes, one with two digits and the other that starts with an uppercase letter.
 
 ShExC:
 
