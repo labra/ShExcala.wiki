@@ -55,6 +55,7 @@ It can be defined using `filterShape` as:
     	    sh:maxCount 1 ;
         ]    .
 
+See [Running example in ShEx](http://goo.gl/HBnfj3)
 
 ## <a name="ExampleGroupingsCardinalities">Example</a>: Groupings and cardinalities
 
