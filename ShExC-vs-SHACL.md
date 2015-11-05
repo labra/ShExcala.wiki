@@ -2,7 +2,7 @@
 
 ## Contents
 * [Groupings and cardinalities](#ExampleGroupingsCardinalities)
-* [[Repeated properties|RepeatedPropertyCodes]]
+* [Repeated properties](#RepeatedPropertyCodes)
 
 
 ## <a name="ExampleGroupingsCardinalities">Example</a>: Groupings and cardinalities
