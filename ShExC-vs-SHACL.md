@@ -1,8 +1,57 @@
 # Examples comparing ShEx compact syntax with SHACL
 
 ## Contents
+* [Optionals with fixed values](#OptionalsWithFixedValues)
 * [Groupings and cardinalities](#ExampleGroupingsCardinalities)
 * [Repeated properties](#RepeatedPropertyCodes)
+
+## <a name="OptionalsWithFixedValues">Example</a>: Optionals with Fixed values
+
+Example: a `<UserShape` has a `rdfs:label` with value `xsd:string` and an optional property `ex:role` which in case that appears must have value `ex:User`.
+
+    <UserShape> {
+       rdfs:label xsd:string,
+       ex:role ex:User ?
+    }
+
+In SHACL the following code doesn't work:
+
+    :UserShape
+       a sh:Shape ;
+       sh:property [
+            sh:predicate rdfs:label ;
+            sh:datatype xsd:string ;
+            sh:minCount 1 ;
+            sh:maxCount 1 ;
+        ] ;
+        sh:property [
+            sh:predicate :role ;
+            sh:hasValue :User ;
+            sh:minCount 0 ;
+            sh:maxCount 1 ;
+        ]    .
+
+It can be defined using `filterShape` as:
+
+    :UserShape
+       a sh:Shape ;
+       sh:property [
+            sh:predicate rdfs:label ;
+            sh:datatype xsd:string ;
+            sh:minCount 1 ;
+            sh:maxCount 1 ;
+        ] ; 
+        sh:property [
+            sh:predicate :role ;
+            sh:hasValue :User ;
+            sh:filterShape [
+                sh:property [
+                    sh:predicate :role ;
+                    sh:minCount 1 ;
+                ]
+            ] ;        
+    	    sh:maxCount 1 ;
+        ]    .
 
 
 ## <a name="ExampleGroupingsCardinalities">Example</a>: Groupings and cardinalities
