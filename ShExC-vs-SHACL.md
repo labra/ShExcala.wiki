@@ -1,8 +1,8 @@
 # Examples comparing ShEx compact syntax with SHACL
 
 ## Contents
-* [[Groupings and cardinalities|#ExampleGroupingsCardinalities]]
-* [[Repeated properties|#RepeatedPropertyCodes]]
+* [[Groupings and cardinalities|ExampleGroupingsCardinalities]]
+* [[Repeated properties|RepeatedPropertyCodes]]
 
 
 ## <a name="ExampleGroupingsCardinalities">Example</a>: Groupings and cardinalities
