@@ -1,5 +1,7 @@
 # Examples comparing ShEx compact syntax with SHACL
 
+This page contains some examples comparing ShExC with SHACL. 
+
 ## Contents
 * [Optionals with fixed values](#OptionalsWithFixedValues)
 * [Groupings and cardinalities](#ExampleGroupingsCardinalities)
