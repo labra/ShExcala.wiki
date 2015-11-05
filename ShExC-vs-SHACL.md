@@ -13,7 +13,7 @@ Example: a `<UserShape` has a `rdfs:label` with value `xsd:string` and an option
 
     <UserShape> {
        rdfs:label xsd:string,
-       ex:role ex:User ?
+       ex:role ( ex:User ) ?
     }
 
 In SHACL the following code doesn't work:
