@@ -55,7 +55,7 @@ It can be defined using `filterShape` as:
     	    sh:maxCount 1 ;
         ]    .
 
-See [Running example in ShEx](http://goo.gl/HBnfj3)
+You can [Run example in ShEx](http://goo.gl/HBnfj3)
 
 ## <a name="ExampleGroupingsCardinalities">Example</a>: Groupings and cardinalities
 
@@ -64,6 +64,8 @@ See [Running example in ShEx](http://goo.gl/HBnfj3)
     }
 
 Is it possible to represent it in SHACL? See [Issue-57](http://www.w3.org/2014/data-shapes/track/issues/57)
+
+You can [Run the example in ShEx](http://goo.gl/5syrbI)
 
 ## <a name="RepeatedPropertyCodes">Repeated properties: two codes</a> items that must have two codes, one with two digits and the other that starts with an uppercase letter.
 
