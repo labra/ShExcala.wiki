@@ -88,8 +88,11 @@ You can [Run example in ShEx](http://goo.gl/HBnfj3)
 
 ## <a name="ExampleGroupingsCardinalities">Example</a>: Groupings and cardinalities
 
+The following example defines a `<Parent>` shape as nodes that the one or more combination of properties `:hasSon` with any value and `:sonBirthDate` with `xsd:date` value. 
+
     <Parent> {
-      ( :hasSon :., :sonBirthDate xsd:date ) +
+      ( :hasSon ., 
+        :sonBirthDate xsd:date ) +
     }
 
 Is it possible to represent it in SHACL? See [Issue-57](http://www.w3.org/2014/data-shapes/track/issues/57)
