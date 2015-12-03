@@ -3,9 +3,36 @@
 This page contains some examples comparing ShExC with SHACL. 
 
 ## Contents
+* [Simple constraints](#SimpleConstraints)
 * [Optionals with fixed values](#OptionalsWithFixedValues)
 * [Groupings and cardinalities](#ExampleGroupingsCardinalities)
 * [Repeated properties](#RepeatedPropertyCodes)
+
+## <a name="SimpleConstraints">Example</a>: Simple constraints
+
+Example: a `:Item` has a `rdfs:label` with value `xsd:string` and an `:code` with value `xsd:integer`
+
+    :Item {
+       rdfs:label xsd:string,
+       :code xsd:integer
+    }
+
+In SHACL
+
+   :Item 
+      a sh:Shape ;
+      sh:property [
+    	  sh:predicate rdfs:label ;
+    	  sh:datatype xsd:string ;
+    	  sh:minCount 1 ;
+    	  sh:maxCount 1 ;
+    	] ;
+      sh:property [
+    	  sh:predicate :code ;
+    	  sh:datatype xsd:integer ;
+    	  sh:minCount 1 ;
+    	  sh:maxCount 1 ;
+    	] .
 
 ## <a name="OptionalsWithFixedValues">Example</a>: Optionals with Fixed values
 
