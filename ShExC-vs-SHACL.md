@@ -7,6 +7,7 @@ This page contains some examples comparing ShExC with SHACL.
 * [Optionals with fixed values](#OptionalsWithFixedValues)
 * [Groupings and cardinalities](#ExampleGroupingsCardinalities)
 * [Repeated properties](#RepeatedPropertyCodes)
+* [Exclusive Or](#ExclusiveOr)
 * [WebIndex data](#WebIndex)
 
 ## <a name="SimpleShapes">Example</a>: Simple shapes
@@ -130,6 +131,81 @@ SHACL:
     	   sh:maxCount 2
     	]
     .
+
+## <a name="ExclusiveOr">Example</a>: Exclusive Or
+
+An `:Item` shape must have a property `rdf:type` with value `:Item` and either `:source` with an IRI or a `:computation` with a value of shape `:Computation`.
+
+In ShEx:
+
+     :Item {
+       a (:Item), 
+       ( :source IRI 
+       | :computation @:Computation 
+       )
+     }
+
+     :Computation { a (:Computation) }
+
+In SHACL:
+
+     :Item a sh:Shape ;
+      sh:property [
+       sh:predicate rdf:type ;
+       sh:hasValue :Item ;
+       sh:minCount 1 ;
+       sh:maxCount 1
+      ] ;
+      sh:constraint [
+      a sh:OrConstraint ;
+      sh:shapes (
+     	[ sh:property [
+     	  sh:predicate :source ;
+     	  sh:nodeKind sh:IRI ;
+     	  sh:minCount 1 ;
+     	  sh:maxCount 1 ;
+     	]]
+     	[ sh:property [
+     	  sh:predicate :computation ;
+     	  sh:valueShape :Computation ;
+     	  sh:minCount 1 ;
+     	  sh:maxCount 1 ;
+     	]]
+       ) 
+      ] ;
+      sh:constraint [
+       a sh:NotConstraint ;
+       sh:shape [ 
+       sh:constraint [
+       a sh:AndConstraint ;
+       sh:shapes (
+        [ sh:property [
+     	  sh:predicate :source ;
+     	  sh:nodeKind sh:IRI ;
+     	  sh:minCount 1 ;
+     	  sh:maxCount 1 
+        ]]
+        [ sh:property [
+     	  sh:predicate :computation ;
+     	  sh:valueShape :Computation ;
+     	  sh:minCount 1 ;
+     	  sh:maxCount 1 ;
+     	]
+        ] 
+       )
+       ]
+       ]
+      ] 
+     .
+     
+     :Computation a sh:Shape ;
+      sh:property [
+       sh:predicate rdf:type ;
+       sh:hasValue :Computation ;
+       sh:minCount 1 ;
+       sh:maxCount 1
+     ] .
+ 
 
 ## <a name="WebIndex">WebIndex data model</a> 
 
