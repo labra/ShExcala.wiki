@@ -3,13 +3,13 @@
 This page contains some examples comparing ShExC with SHACL. 
 
 ## Contents
-* [Simple constraints](#SimpleConstraints)
+* [Simple shapes](#SimpleShapes)
 * [Optionals with fixed values](#OptionalsWithFixedValues)
 * [Groupings and cardinalities](#ExampleGroupingsCardinalities)
 * [Repeated properties](#RepeatedPropertyCodes)
 * [WebIndex data](#WebIndex)
 
-## <a name="SimpleConstraints">Example</a>: Simple constraints
+## <a name="SimpleShapes">Example</a>: Simple shapes
 
 Example: a `:Item` has a `rdfs:label` with value `xsd:string` and an `:code` with value `xsd:integer`
 
