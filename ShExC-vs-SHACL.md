@@ -19,20 +19,20 @@ Example: a `:Item` has a `rdfs:label` with value `xsd:string` and an `:code` wit
 
 In SHACL
 
-   :Item 
-      a sh:Shape ;
-      sh:property [
-    	  sh:predicate rdfs:label ;
-    	  sh:datatype xsd:string ;
-    	  sh:minCount 1 ;
-    	  sh:maxCount 1 ;
-    	] ;
-      sh:property [
-    	  sh:predicate :code ;
-    	  sh:datatype xsd:integer ;
-    	  sh:minCount 1 ;
-    	  sh:maxCount 1 ;
-    	] .
+    :Item 
+       a sh:Shape ;
+       sh:property [
+     	  sh:predicate rdfs:label ;
+     	  sh:datatype xsd:string ;
+     	  sh:minCount 1 ;
+     	  sh:maxCount 1 ;
+     	] ;
+       sh:property [
+     	  sh:predicate :code ;
+     	  sh:datatype xsd:integer ;
+     	  sh:minCount 1 ;
+     	  sh:maxCount 1 ;
+     	] .
 
 ## <a name="OptionalsWithFixedValues">Example</a>: Optionals with Fixed values
 
