@@ -1,12 +1,16 @@
 # Examples comparing ShEx compact syntax with SHACL
 
 This page contains some examples comparing ShExC with SHACL. 
+Some of these examples have appeared when trying to convert an existing ShEx schema (the WebIndex) to SHACL. The following paper contains some of this examples in the context of that schema.
+
+* Validating and Describing Linked Data Portals using Shapes, by Jose Emilio Labra Gayo, Eric Prud'hommeaux, Harold Solbrig, Iovka Boneva. Draft under review, submitted to Semantic Web Journal. [PDF](http://www.semantic-web-journal.net/system/files/swj1260.pdf)
 
 ## Contents
 * [Simple constraints](#SimpleConstraints)
 * [Optionals with fixed values](#OptionalsWithFixedValues)
 * [Groupings and cardinalities](#ExampleGroupingsCardinalities)
 * [Repeated properties](#RepeatedPropertyCodes)
+
 
 ## <a name="SimpleConstraints">Example</a>: Simple constraints
 
