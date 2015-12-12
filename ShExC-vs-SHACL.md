@@ -106,7 +106,7 @@ Define items that must have two codes, one with two digits and the other that st
 ShExC:
 
     <item> {
-     :code xsd:string PATTERN "\d{2}", 
+     :code xsd:string PATTERN "\\d{2}", 
      :code xsd:string PATTERN "^[A-Z]"
     }
 
