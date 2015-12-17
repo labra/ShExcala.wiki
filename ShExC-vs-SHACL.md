@@ -3,12 +3,12 @@
 This page contains some examples comparing ShExC with SHACL. 
 
 ## Contents
-* [Simple shapes](#SimpleShapes)
-* [Optionals with fixed values](#OptionalsWithFixedValues)
-* [Groupings and cardinalities](#ExampleGroupingsCardinalities)
-* [Repeated properties](#RepeatedPropertyCodes)
-* [Exclusive Or](#ExclusiveOr)
-* [WebIndex data](#WebIndex)
+* [Simple shapes](#user-content-SimpleShapes)
+* [Optionals with fixed values](#user-content-OptionalsWithFixedValues)
+* [Groupings and cardinalities](#user-content-ExampleGroupingsCardinalities)
+* [Repeated properties](#user-content-RepeatedPropertyCodes)
+* [Exclusive Or](#user-content-ExclusiveOr)
+* [WebIndex data](#user-content-WebIndex)
 
 ## <a name="SimpleShapes">Example</a>: Simple shapes
 
