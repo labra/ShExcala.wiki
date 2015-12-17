@@ -84,6 +84,35 @@ It can be defined using `filterShape` as:
     	    sh:maxCount 1 ;
         ]    .
 
+Another solution is to use `OrConstraint` as:
+
+    :UserShape a sh:Shape ;
+      sh:property [
+    	  sh:predicate rdfs:label ;
+    	  sh:datatype xsd:string ;
+    	  sh:minCount 1 ;
+    	  sh:maxCount 1 ;
+    	] ;
+      sh:constraint [
+       a sh:OrConstraint ;
+       sh:shapes (
+        [ a sh:Shape ;
+      	  sh:property [
+     	   sh:predicate :role ;
+     	   sh:maxCount 0
+     	  ]
+    	]
+    	[ a sh:Shape ;
+    	 sh:property [
+          sh:predicate :role ;
+    	  sh:hasValue :User ;
+    	  sh:minCount 1 ;
+    	  sh:maxCount 1 ;
+    	 ]
+    	]
+       )
+      ] 
+    .
 You can [Run example in ShEx](http://goo.gl/HBnfj3)
 
 ## <a name="ExampleGroupingsCardinalities">Example</a>: Groupings and cardinalities
