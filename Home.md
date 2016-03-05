@@ -6,7 +6,7 @@ ShExcala can be used in the following ways:
 
 * As a standalone command line tool. The binaries include a .zip or .tgz file. Once decompressed, it contains an executable file at folder bin which can be used to execute the tool.
 
-* As a Jar library. Given that it has been implemented as a Scala library, it can be invoked from any JVM lanuage like Scala or Java. The Jars are published in [BinTray](https://bintray.com/labra/maven/shExcala/view)
+* As a Jar library. Given that it has been implemented as a Scala library, it can be invoked from any JVM lanuage like Scala or Java. The Jars are published in [BinTray](https://bintray.com/labra/maven/shexcala/view)
 
 ## Validate a Turtle file
 
